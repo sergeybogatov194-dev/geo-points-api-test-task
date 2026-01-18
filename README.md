@@ -17,8 +17,8 @@ REST API сервис для создания географических то�
 ## Установка и запуск проекта
 ### 1. Клонировать репозиторий
 ```bash
-git clone <repository_url>
-cd <project_folder>
+git clone https://github.com/sergeybogatov194-dev/geo-points-api-test-task.git
+cd geo-points-api-test-task
 ``` 
 
 ### 2. Создать и активировать виртуальное окружение
